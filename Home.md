@@ -1,4 +1,4 @@
-# BottomSheetDialog
+# Bottom Sheet Dialog
 
 Google introduced official bottomsheets implementation in Support library 23.2.0.
 Thanks for your support!
